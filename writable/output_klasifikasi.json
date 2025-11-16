@@ -1,0 +1,1096 @@
+{
+    "total_data": 1048,
+    "train_size": 838,
+    "test_size": 210,
+    "accuracy": 0.9809523809523809,
+    "confusion_matrix": [
+        [
+            148,
+            0
+        ],
+        [
+            4,
+            58
+        ]
+    ],
+    "classification_report": {
+        "Negatif": {
+            "precision": 1,
+            "recall": 0.9354838709677419,
+            "f1-score": 0.9666666666666667,
+            "support": 62
+        },
+        "Positif": {
+            "precision": 0.9736842105263158,
+            "recall": 1,
+            "f1-score": 0.9866666666666667,
+            "support": 148
+        },
+        "accuracy": 0.9809523809523809,
+        "macro avg": {
+            "precision": 0.986842105263158,
+            "recall": 0.967741935483871,
+            "f1-score": 0.9766666666666667,
+            "support": 210
+        },
+        "weighted avg": {
+            "precision": 0.981453634085213,
+            "recall": 0.9809523809523809,
+            "f1-score": 0.9807619047619048,
+            "support": 210
+        }
+    },
+    "heatmap_base64": "iVBORw0KGgoAAAANSUhEUgAAAZAAAAEsCAYAAADtt+XCAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjEwLjMsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvZiW1igAAAAlwSFlzAAAPYQAAD2EBqD+naQAANJ1JREFUeJzt3Qd4FOXWB\/Azm0YKEDpBWui9F6kBAZESiDSlBqQXkY6oSBECghA6qCAgTRAiSJFeIhKaVEE6gpdeQgsd9nvO4dt1N9mEzbDJzG7+v\/vMze7MZPfdJc6Z97xNMRqNRgIAAEgkQ2J\/AQAAgCGAAACAKgggAACgCgIIAACoggACAACqIIAAAIAqCCAAAKAKAggAAKiCAAIAAKoggAAAgCoIIAAAoAoCCAAAqIIAAgAAqiCAAACAKgggkKROnz5N7777LqVNm5YURaGVK1c69PX\/+ecfed158+Y59HWdWY0aNWQDSGoIICnA2bNnqWvXrpQnTx5KlSoVpUmThqpUqUKTJ0+mR48eJel7h4aG0tGjR2n06NG0YMECKleuHLmK9u3bS\/Di79PW98jBk4\/z9s033yT69S9fvkzDhw+nQ4cOOajEAI7l7uDXA51Zu3YtNW\/enLy8vKhdu3ZUrFgxevr0Ke3cuZMGDhxIx44do++++y5J3psvqlFRUfT5559Tr169kuQ9cuXKJe\/j4eFBWnB3d6eHDx\/S6tWrqUWLFlbHFi1aJAH78ePHql6bA8iIESMod+7cVKpUKbt\/b+PGjareDyCxEEBc2Pnz5+nDDz+Ui+zWrVspICDAfKxnz5505swZCTBJ5caNG\/LT398\/yd6D7+75Iq0VDsxcm1uyZEmcALJ48WJq0KABrVixIlnKwoHMx8eHPD09k+X9AIiXtAXX1K1bN16u2PjHH3\/Ydf6zZ8+MI0eONObJk8fo6elpzJUrl3HIkCHGx48fW53H+xs0aGD8\/fffjeXLlzd6eXkZAwMDjfPnzzefM2zYMHlvy41\/j4WGhpofWzL9jqWNGzcaq1SpYkybNq3R19fXWKBAASmTyfnz5+V35s6da\/V7W7ZsMVatWtXo4+Mjv9uoUSPj8ePHbb7f6dOnpUx8Xpo0aYzt27c3xsTEvPb74t\/hMs2bN0++g+joaPOxvXv3ymuvWLFCfo4fP9587NatW8b+\/fsbixUrJr+fOnVq43vvvWc8dOiQ+Zxt27bF+f4sP2dQUJCxaNGixv379xurVatm9Pb2Nn7yySfmY7yZtGvXTsoX+\/O\/++67Rn9\/f+OlS5de+1kBbEEbiAvjtAq3e1SuXNmu8zt16kRffvkllSlThsLDwykoKIjGjBkjtZjYuPbSrFkzqlOnDk2YMIHSpUsnbQKcEmNNmjSR12AtW7aU9o9JkyYlqvz8Wg0bNqQnT57QyJEj5X0aNWpEf\/zxR4K\/t3nzZqpbty5dv35d2hD69etHu3btkpoCN7rHxjWH+\/fvy2flx9wgz6kje\/Fn5ZpQRESEVe2jUKFC8l3Gdu7cOelMwJ9t4sSJkkrkdiL+vjltxQoXLiyfmXXp0kW+P96qV69ufp1bt25RvXr1JL3F323NmjVtlo\/bujJlyiTtUS9evJB93377raS6pk6dStmyZbP7swJYsRlWwOndvXtX7lgbN25s1\/l898vnd+rUyWr\/gAEDZP\/WrVvN+7j2wPsiIyPN+65fvy53uXxnHbt2YHn3nZgaSHh4uDy\/ceNGvOW2VQMpVaqUMXPmzHKnb3L48GGjwWCQu\/HY7\/fRRx9Zveb7779vzJAhQ7zvafk5uAbBmjVrZqxVq5Y8fvHihTFr1qzGESNG2PwOuEbH58T+HPz9cQ3QZN++fTZrV4xrGHxs1qxZNo9Z1kDYhg0b5PxRo0YZz507Z\/Tz8zOGhIS89jMCJAQ1EBd17949+Zk6dWq7zl+3bp385Lt1S\/3795efsdtKihQpQtWqVTM\/5zvcggULyt21o5jaTlatWkUvX76063euXLkivZa4NpQ+fXrz\/hIlSkhtyfQ5LXXr1s3qOX8uvrs3fYf2aNWqFW3fvp2uXr0q7U38k\/fF125iMLz6T49rBPxefn5+8v0dOHDA7vfk1+nQoYNd53JXau6Jx7UarjFxuxHXQgDeBAKIi+KupYxTM\/a4cOGCXNTy5ctntT9r1qxyIefjlnLmzBnnNTiNFR0dTY7ywQcfSNqJU2tZsmSRVNqyZcsSDCamcvLFODZOC928eZNiYmIS\/Cz8OVhiPkv9+vUlWC9dulR6X5UvXz7Od2nC5ef0Xv78+SUIZMyYUQLwkSNH6O7du3a\/51tvvZWoBnPuSsxBlQPslClTKHPmzHb\/LoAtCCAuHEA4t\/3XX38l6vc4l28PNzc3m\/uNRqPq9zDl5028vb0pMjJS2jTatm0rF1gOKlyTiH3um3iTz2LCgYDv7OfPn0+\/\/PJLvLUPFhYWJjU9bs9YuHAhbdiwgTZt2kRFixa1u6Zl+n4S4+DBg9IuxLjNBeBNIYC4MG6k5UGEPBbjdbirL1+8ePCbpWvXrtGdO3fkuKPwHT6\/ZmyxazmMa0W1atWSxubjx4\/LgEROEW3bti3ez8FOnjwZ59iJEyfkbt\/X15eSAgcNvkhzrc9WxwOT5cuXS4P3nDlz5DxOL9WuXTvOd2JvMLcH17o43cWpR26UHzduHO3bt89hrw8pEwKICxs0aJBcLDkFxIEgNg4u3EPHlIJhsXtK8YWb8XgGR8mbN6+karhGYdl2wXfulm7fvh3nd00D6rhnli081oXP4ZqA5QWZa2Lc68j0OZMCB4WvvvqKpk2bJqm\/hGo8sWs3P\/\/8M126dMlqnynQ2Qq2iTV48GC6ePGifC\/8b8qDE7lXVnzfI4A9MJDQhfGFmruTctqH8\/+WI9G5WytftLixmZUsWVIuKDwqnS9Y3KV07969csEJCQmJt4uoGnzXzRe0999\/n3r37i0D4GbOnEkFChSwakTmBl9OYXHw4poFp19mzJhB2bNnp6pVq8b7+uPHj5furZUqVaKOHTvKSHXursrzcXG33qTCtaUvvvjCrpohfzauEXAXa04ncbsJd7mO\/e\/H7U+zZs2S9hUOKBUrVqTAwMBElYtrbPy9DRs2zNyteO7cuTJf1tChQ6U2AqBKgn20wCWcOnXK2LlzZ2Pu3LllgCAPXOPBeVOnTrUaJMgDCbnrKQ8K9PDwMObIkSPBgYSv6z4aXzde0wBBHkjH5SlYsKBx4cKFcbrx8mBA7oacLVs2OY9\/tmzZUj5P7PeI3dV18+bN8hl5gB0PDgwODo53IGHsbsL8WryfX9vebrzxia8bL3d3DggIkPJxOaOiomx2v121apWxSJEiRnd3d5sDCW2xfJ179+7Jv1eZMmXk39dS3759pWszvzeAGgr\/n7rQAwAAKRnaQAAAQBUEEAAAUAUBBAAAVEEAAQAAVRBAAABAFQQQAABQBQEEAABUSTEj0b1LJ82a3OB8ovdN07oIoAOp3JPnmvLooOv+vaWYAAIA4FAKEjgIIAAAaiiOmy3ZWSGAAACooaAGggACAKCGwfZCZCkJAggAgBoKUlgIIAAAaihIYSGAAACooaAGggACAKCGAW0gCCAAAGooSGEhgAAAqKEghYUAAgCghoIaCAIIAIAabmgDQQABAFBDQQ0EAQQAQA0FbSAIIAAAaiiogSCAAACoYUAbCAIIAIAaClJYCCAAAGooSGEhgAAAqGFACgsBBABADQUpLAQQAAA1FKSwEEAAANRQEEAQQAAA1DCgDQQBBABADQVtIAggAABqKEhhIYAAAKihoAaCAAIAoILBgBoIvgEAADUUO7dEioyMpODgYMqWLRspikIrV640H3v27BkNHjyYihcvTr6+vnJOu3bt6PLly1avkTt3bvldy23s2LHkaAggAAAqKLEu0PFtiRUTE0MlS5ak6dOnxzn28OFDOnDgAA0dOlR+RkRE0MmTJ6lRo0Zxzh05ciRduXLFvH388cfkaEhhAQCooCRRG0i9evVksyVt2rS0adMmq33Tpk2jChUq0MWLFylnzpzm\/alTp6asWbNSUkINBABAZRuIwY7tyZMndO\/ePauN9znK3bt3JZj5+\/tb7eeUVYYMGah06dI0fvx4ev78OTkaAggAQBK2gYwZM0ZqDpYb73OEx48fS5tIy5YtKU2aNOb9vXv3pp9++om2bdtGXbt2pbCwMBo0aBC5dAorffr0dOrUKcqYMSN99NFHNHnyZKmGAQA4awpryJAh1K9fP6t9Xl5eb\/z+3KDeokULMhqNNHPmTKtjlu9XokQJ8vT0lEDCgcsR763LGsjTp0+lesfmz58v0RUAwJkb0b28vKR2YLm96UXcFDwuXLggbSKWtQ9bKlasKCmsf\/75h1y2BlKpUiUKCQmhsmXLSlTlapi3t7fNc3\/44YdkLx8AgNbjQJ79f\/A4ffq0pKi4neN1Dh06JOXNnDmz6waQhQsXUnh4OJ09e1YiNzcOoRYCALqkJM3LPnjwgM6cOWN+fv78eQkAnOIPCAigZs2aSRfeNWvW0IsXL+jq1atyHh\/nVFVUVBTt2bOHatasKU0A\/Lxv377Upk0bSpcunUPLqhj5Vl+HAgMDaf\/+\/XZFV3t4l+7lkNcB5xe9b5rWRQAdSPWGt88Z2\/9k13k3532YqNfdvn27XPxjCw0NpeHDh8u10RaujdSoUUOCS48ePejEiRPS24vPb9u2rbSLOLL9Q3c1EEscdQEAUto4kBo1akgKPz6vu+cvU6YM7d69m5KDrgLIlClTqEuXLpQqVSp5nBBuHwEA0IpiwGSKukphWaat4qummSL\/uXPnEvXaSGGBCVJY4IgUVpZOP9t13rXZzclVues1bYUUFgCkxBSWM9HVOJDYE4HxxGGxPXr0SI4BALjiZIrORLcBZMSIEdKdLTYOKnwMAEDrNhDFjs2V6SqFZYmbZmxF78OHD0t\/ZwAALSkuXrtwyhoID3ThAMH\/OAUKFJDHpo0nIatTp46MwoRXqpTJS8sndaVzG0fTo4PTKLhGiXjPnfL5h3JOr1Y1rPbny5mZloV3oX+3jqVrv4+nLT\/0perl8idD6SG5\/bR4EdWr8w6VL12cWn\/YnI4eOaJ1kZyWghSW\/mogkyZNktoHT6bIqSoOGiY8ypJX2uIpT+AVX28vOnrqEv24KoqWTuwS73mNapagCsVz0+Xrd+Ici5jSjc5cvE71uk6hR0+eUa9WNWVf0eDhdO3W\/ST+BJBc1v+2jr4ZN4a+GDaCihcvSYsWzKfuXTvSqjXrHTZgNyVRXDw4OGUA4dGWjLvxVq5cmTw8PLQukq5t\/OO4bAnJliktTRzcnIJ7TKdfpna3OpbB35fy58pM3Ucsor9Ov1oWc+iUVdTtg+pUJF82unbrZJKWH5LPgvlzqUmzFhTyflN5zoEkMnI7rYxYQR07x3\/zAbYpLt6+4XQpLNNMvIwXQeEeV7EXYjFtYP9d0pxR7Sh8\/hb6+9yrOXMs3boTQyfPX6VWDSuQTypPcnMzUKemVenarXt08PhFTcoMjvfs6VP6+\/gxertSZfM+nlzv7bcr05HDBzUtm7NSkMLSVw2E2z947V6eMZJX17L15Zsa13kSMXi9\/h3q0PMXL2n6ku3xntOg2zRaGt6FbvzxDb18aaQb0Q+occ8ZdOf+o2QtKySd6DvR8t9M7FQVPz9\/PnGDcuEVxcWDg9MFkK1bt5p7WPHEYGrxBGKxl4w0vnxBisGNUpLShXNQz5Y1qHKrrxM8L3xIC7px+z7V\/mgSPXrylNq\/X5lWTO5KVduMp6s3UdsDsEVBANFXAAkKCrL5OLF41a3YY0XcspQnj4AKlJJUKZ2XMqf3o1Pr\/ht46e7uRmP7NaFerWtSoQbDqEaFAlS\/WjEKCBpE92NeTZ3fZ8wyqvV2IWoTXJG+mbtJw08AjpLOPx25ubnRrVu3rPbzc14BFBJPQRuIvtpALK1fv5527txpfj59+nQqVaoUtWrViqKjo1+7hCSvJWK5uWcpSynN4rX7qHyLMVTxw7HmjXthhf+4WRrUGbd7sJcvX1r9LqeycIflOjw8PalwkaK0Z3eUeR\/\/m+\/ZE0UlSpbWtGzOSkEbiH4DyMCBA82N5UePHpW57OvXry9zZMVeXzg2W0tIumr6ytfbk0oUeEs2lvutDPI4R9Z0dPtuDB0\/e8Vqe\/b8BV27eY9OX7gu5+85cp6i7z2k2V+1o+IF3pIxIWF9QuR11u88pvGnA0dqG9qBIpYvo19X\/kLnzp6lUSOHS0eVkPebaF00p6Qo9m2uTFcpLEscKIoUKSKPV6xYQcHBwRQWFiaLpXAggVfKFMlFG2d\/Yn4+bsCrLpoLft1NXYYtfO3vcy+sxr1m0PCewfTbt73Jw90gvbWa9\/1OxpeA63ivXn2Kvn2bZkybQjdv3qCChQrTjG9nUwaksFRRXD06OHMA4UGDpskUN2\/eTO3atZPH3MiObrz\/+f3P04maqp7bPWI7cPwiNer5KqUFrq1l6zaywZszoA1EvwGkatWqkqqqUqUK7d27l5YuXSr7T506RdmzZ9e6eACQwimIH\/ptA5k2bRq5u7vT8uXLaebMmfTWW69y\/L\/99hu99957WhcPAFI4g0Gxa3Nluq2B5MyZk9asWRNnf3h4uCblAQCwpLh2bHDuAMJ45OzKlSvp77\/\/ludFixalRo0aSX92AAAtGVy8duHUAeTMmTPS2+rSpUtUsGBB8wDBHDly0Nq1aylv3rxaFxEAUjAFVRD9toH07t1bgsS\/\/\/4rXXd5u3jxoszSy8cAALSkYCChfgPIjh07aNy4cVarD\/LEb2PHjpVjAACuOJAwMjJSxr1ly5ZNAhCn8WNPKPvll19SQEAAeXt7U+3aten06dNW59y+fZtat24tg6h5YtqOHTvaXCLcZQMIjya\/fz\/uYkb8JfAYEQAAV+yFFRMTQyVLlpTpm2zhG+spU6bQrFmzaM+ePeTr60t169alx49fzWXHOHgcO3aMNm3aJJ2ROCh16dIl5bSBNGzYUD7wnDlzqEKFV5Mg8pfVrVs3aUgHANCSkkTpqXr16slmC9c+eNXWL774gho3biz7fvzxR8qSJYvUVD788EPpdMRzCe7bt4\/KlSsn50ydOlXalL\/55hup2bh8DYQjbL58+WRVwlSpUsnGgwp53+TJk7UuHgCkcIoGc2HxFE9Xr16VtJUJL\/tdsWJFiop6NVEm\/+S0lSl4MD6fFxDjm3CXroHwDKHjx4+nX3\/9lZ4+fUohISGyzC1H+8KFC0sAAQBwlhrIExvrE3GKnrfE4uDBuMZhiZ+bjvFPXpTPEg\/K5vZk0zkuWwMZPXo0ffbZZ+Tn5yejz9etWydVM25UQvAAAGdrAxkzZozUEiw33ucKdBdAOJ83Y8YM2rBhgwSO1atX06JFi+KsVwEA4AwprCE21ififWpkzZpVfl67ds1qPz83HeOf16+\/Wq7B5Pnz59Izy3SOywYQHuthOV075+64qnj58mVNywUAoGYciJeN9YnUpK8Yj4PjILBlyxbzPp6dnNs2KlWqJM\/55507d+jPP\/+0Wi6cb8K5rcSl20A4UnKDuSUPDw969uyZZmUCAIhNSaIxgjxUgWfisGw4P3TokLRh8ByBffr0oVGjRlH+\/PkloAwdOlR6VnF7MeO2Yp5wtnPnztLVl6+dvXr1kh5ajuyBpcsAwt3U2rdvbxWhuX8zd9\/l\/s4mERERGpUQACDp5sLav38\/1axZ0\/zctAIrdyaaN28eDRo0SMaK8DAHrmnw0hfcbdfyxpvT\/hw0atWqJb2vmjZtKj1bHU0x8hVbRzp06GDXeXPnzk3U6yZm0SVwbdH7pmldBNCBVG94+1xtwk67zvu9f1VyVbqrgSQ2MAAAaEFx8XmunDKAAAA4AwXxAwEEAEANA9YDQQABAFBDQRUEAQQAQA0F8QMBBABADQMiCAIIAIAaBrSBIIAAAKhhQPxAAAEAUENBCgsBBABADQXxQ30A4QWf7IUlaAHA1bghgqgPIKaZH+2p5r148ULt2wAA6JKCAKI+gGCBJwBIyRTED7SBAACoYUAEcVwA4fnpd+zYISsKPn361OpY7969HfU2AAC6YEA\/XscEkIMHD8oytA8fPpRAwitn3bx5k3x8fChz5swIIADgchTED8esid63b18KDg6m6Oho8vb2pt27d9OFCxeobNmy9M033zjiLQAAdJfCMtixuTKHBBBer7d\/\/\/6ydKKbmxs9efKEcuTIQePGjaPPPvvMEW8BAKArip2bK3NIAPHw8JDgwThlxe0gLG3atPTvv\/864i0AAHTFzaDYtbkyh7SBlC5dmvbt20f58+enoKAg+vLLL6UNZMGCBVSsWDFHvAUAgK4oLp6eSrYaSFhYGAUEBMjj0aNHU7p06ah79+5048YN+u677xzxFgAAuqIo9m2uzCE1kHLlypkfcwpr\/fr1jnhZAADdUlw9OtgBAwkBAFRwc\/H2jWQLIIGBgQlG43PnzjnibQAAdEPRugCuEkD69Olj9fzZs2cyuJBTWQMHDnTEWwAA6IohCVJYuXPnljF0sfXo0YOmT59ONWrUkBk\/LHXt2pVmzZpFThtAPvnkE5v7+QPv37\/fEW8BAKArShJUQbg3q+Xs5X\/99RfVqVOHmjdvbt7XuXNnGjlypPk5z\/jh1L2w4lOvXj1asWJFUr4FAIBmc2EZ7NgSI1OmTJQ1a1bztmbNGsqbN68Mj7AMGJbnpEmThlwygCxfvlzmxQIASKlTmTx58oTu3btntfG+1+FJaRcuXEgfffSRVRvzokWLKGPGjDLGbsiQITIHodMPJLT8gEajka5evSrjQGbMmOGItwAAcMoU1pgxY2jEiBFW+4YNG0bDhw9P8PdWrlxJd+7cofbt25v3tWrVinLlykXZsmWjI0eO0ODBg+nkyZMUERFBWlCMfLV\/Q\/xFWAYQntaEq2Lc4FOoUCHSA+\/SvbQuAuhE9L5pWhcBdCDVG94+9\/zlb7vOm1g\/T5wah5eXl2wJqVu3Lnl6etLq1avjPWfr1q1Uq1YtOnPmjKS6nLIG8rpIqgfXd0\/RugigE\/P2\/aN1EUAHulXKnSxronvZESxi455Ymzdvfm3NomLFivJTqwDikDYQnoH3+vXrcfbfunVLjgEAuBqDYt+mxty5c2VWjwYNGrx2JnRmmkrKKWsg8WXBuNrGVTAAAFdjSKKRhC9fvpQAEhoaSu7u\/12iz549S4sXL5bF+zJkyCBtILwWU\/Xq1alEiRLkdAFkypRXaSFu\/5g9ezb5+fmZj3Ff5sjISN20gQAAOMNcWJs3b5YlMbj3lSW+GedjkyZNkpVfec2lpk2b0hdffEFaeaMAEh4ebq6B8EhIy3QVf1geVanVCEkAgKTklkSDIN59912bWR0OGLFHoWvtjQLI+fPn5WfNmjWlsYencQcASAkMmI3XMW0g27Ztc8TLAAA4DYPWBXCV74DzcF9\/\/XWc\/bwmuuUcLgAArkLBglKOCSDcWM49A2zNhcXHAABcjRvWRHdMCuvBgwc2u+t6eHjIvC8AAK7G4NqxIflqIMWLF6elS5fG2f\/TTz9RkSJFHPEWAABOOZmiK3NIDWTo0KHUpEkTGejyzjvvyL4tW7bIoBeekRcAwNUorh0bki+ABAcHy8yRYWFhEjC8vb2pZMmSMtEXpnMHAFfkhgjimADCeM4W07wt3O6xZMkSGjBgAP35559WK2wBALgCA+KHY7syc48rnr+F56qfMGGCpLN2797tyLcAAHD5yRRTTA2EF46aN28ezZkzR2oeLVq0kEkUOaWFBnQAcFVurh4dkroGwm0fBQsWlFkheYKvy5cv09SpUx1XOgAAnVIwkPDNaiC\/\/fYb9e7dm7p370758+d3XKkAAHTO4OrRIalrIDt37qT79+9T2bJlZWWsadOm0c2bNx1XOgAAnTKgDeTNAsjbb79N33\/\/PV25coW6du0qAwe5AZ0XRNm0aZMEFwAAV+3G62bH5soc0gvL19dXFj\/hGsnRo0epf\/\/+NHbsWFmSsVGjRo54CwAAXVHQBuL4GYm5UZ1n4f3f\/\/4nY0EAAFyRASksxw0kjI1XJwwJCZENAMDVGFy9eqFlAAEAcGVurl69sAMCCACACgriBwIIAIAaBq0LoAMIIAAAKiiogiCAAACo4YYAoq9aGK8dYhrJzuNKMBARAPRKsXNLjOHDh0vNxnIrVKiQ+fjjx4+pZ8+elCFDBvLz86OmTZvStWvXSCu6CiBPnz41r6E+f\/58+bIAAFLSQMKiRYvK7B6mjQdom\/Tt25dWr15NP\/\/8M+3YsUMmsOXVYLWiqxRWpUqVZNwIz61lNBplokZe3dCWH374IdnLBwCQ1G0g7u7ulDVr1jj77969K8tm8FLhpqXD586dS4ULF5Z1l3hqqRRdA1m4cCHVr1+fHjx4IP84\/IVFR0fb3AAAXHEurNOnT8ucgnny5KHWrVvTxYsXZT+v7vrs2TOqXbu2+VxOb+XMmZOioqKIUnoNJEuWLDKHFgsMDKQFCxZIrg8AQG8UO8\/jBfZ4s+Tl5SVbbDyrOS\/Qx1NCcfpqxIgRVK1aNfrrr79k8T5PT0\/y9\/ePc93kY1rQVQ3E0vnz5xE8AEC3lFiN3fFtY8aMobRp01ptvM+WevXqUfPmzalEiRJUt25dWrduHd25c4eWLVtGeqSrGsiUKVOoS5culCpVKnmcEG4fAQDQisHO84YMGUL9+vWz2mer9mEL1zYKFChAZ86coTp16khHIw4olrUQ7oVlq80kxQWQ8PBwyflxAOHH8eGojgACAM4wmaJXPOkqe3B78NmzZ6lt27bSucjDw4O2bNki3XfZyZMnpY2EOyBRSg8gnLay9RgAQG+UJOiENWDAAAoODqZcuXJJF91hw4bJzOYtW7aU1FfHjh2lNsNj5tKkSUMff\/yxBA8temDpug1k5MiR9PDhwzj7Hz16JMcAALRkIMWuLTF4HSUOFtyI3qJFC2kH5i66mTJlkuOcmWnYsKHUQKpXry6pq4iICNKKYuQBFzrEUZd7IfCqhpZu3bol+168eJGo17v\/5KWDSwjOatGBV90iIWXrVin3G\/3+mr\/sGwHesFgWclW6SmFZ4rhma6DO4cOHpfoGAKAlA+bC0l8ASZcunbn7G\/c+sAwiXOvgRqVu3bppWkYAAEOiZ7pyPboLIJMmTZLaB0+myINouOHIhAfR5M6dW7MeBwAAJgrih\/4CSGhoqHkkeuXKlaXbGgCA3igIIPoLICZBQUHmxzwrLw+gscRd2AAAtOKGCKLfbrzchbdXr17S48rX11faRiw3AAAtKXb+z5XptgYycOBA2rZtG82cOVNGYU6fPp0uXbpE3377rXnCRUi8eXO+p2mTJ1LL1m2p\/+DPtC4OJJGoXxbQ7lULrfaly5qd2o+dI49j7tymyKWz6eKxA\/T08UNKH5CDKjT8kPKXr6ZRiZ2P4tqxwbkDCC+a8uOPP1KNGjWoQ4cOMiNlvnz5ZITmokWLZMoTSJxjfx2liJ+XUv4CBbUuCiSDDG\/loqYD\/7vZMri5mR+v\/348PXn4gBr3GU6p\/NLSyd3baO2MMGo1fCplzpVPoxI7F8XFaxdOncK6ffu2zIdvau\/g56xq1aoUGRmpcemcz8OHMTR0yED6fPhISo32oxTBYHAjX\/\/05s079X89Gq+cOU6lajemrHkKkX\/mAKrYqBV5+fjStX9Oa1pmZ+KWROuBOBPdBhAOHqb5sHjRFNN0xlwziT0fPrze16O\/oirVgqji25W1Lgokk+hrl+i7Pi1pzsBQ+m3WWLp367r5WEC+InRq7w56\/OAeGV++pJO7t9PzZ08pR6ESmpbZmShJtKStM9FtCovTVjzqnHtjffrppzLB2LRp02RFrokTJ2pdPKey4be1dOLv4\/Tjkp+1Lgokk6x5C1HdTgMoXUB2ae\/g9pBlYf2p3ahvydPbhxr0+JzWzQyjmb2aS2rL3dOLGvUeRv5Z3tK66E5D0boAOqDbAMKLx5vwEo4nTpyQJR25HYQXW0nsCmBPyUP1lMrO7OrVKzTh6zE0\/bs5KfLzp1SBJcqbH2fKkUdSVXMGtKVTeyOpWNB7FBUxX9pAmg4aS95+aejMgShaO300tfhsAmXMEahp2Z2FwdWrF86cwoqNG8+bNGny2uDBbK0ANmFcyuy5deL4Mbp9+xa1+aApVSxdTLYD+\/fRT4sXyuPETkoJzimVr5\/0wrpz\/bJsh7b8SnU69qOcRUpTppx5qVJIG8ocmF\/2g30UpLD0WwOJb0VCnhuLF5zimghPZ8yz9tqzAhjXQFKi8hUr0U8rVlntG\/nl55QrMJBCO3Sy+f2B63n6+JEEjsKVa9Hz\/6+dK4ohTqO7Tifn1iUFSSz9BhCe9\/7GjRsyoNA0cDA6Opp8fHzIz8+Prl+\/Lg3tPFYkR44cr10BLKVO586DMPPlL2C1L5W3N\/mn9Y+zH1xH5E\/fUZ5Sb1PqDJkp5s4tilq5QAJEwYo1yMvHj\/yzZKMt8yZT9Q87Uyq\/NHT2z1104dgBCumDtXbspSB+6DeFFRYWRuXLl6fTp0\/LGiC8nTp1iipWrEiTJ0+WZRx5MRXLthIAeOX+7Zu0btYYmj+kk4zvSOWbhj4cOol80viTm7s7hfQdJd16V00aRgu+6EbHd22WRvfAkhW0LrrTUOzcXJluF5TKmzcvrVixgkqVKmW1\/+DBg7Ia17lz52jXrl3ymBeeep2UWgOBuLCgFDhiQan95+\/ZdV65QNcdd6XbFBYHhefPn8fZz\/uuXr0qj7Nly0b379\/XoHQAkNIprl69cOYUVs2aNalr165S4zDhx927d6d33nlHnh89elSmfQcASG4KUlj6DSBz5syRpWvLli1rbhQvV66c7ONjjBvTJ0yYoHVRASAlUhBBdJvC4gbyTZs2yQBCbjxnBQsWlM2ylgIAoAUDclj6DSAm3FWXx35wo7q7u+6LCwAphKJ1AXRAtyksHv\/RsWNHGfdRtGhR6bbLPv74Y6wHAgDaU5DC0m0A4dHkPJni9u3bZeS55bxYS5cu1bRsAAAKViTUbwBZuXKlzL7L639wCsuEayNnz57VtGwAAAbFvi0xeB4\/HkCdOnVqWc47JCSETp48aXUOL7LH10TLrVu3bqQF3QYQnsaEv8DYYmJirAIKAICrpLB27NhBPXv2pN27d0snIl6+4t1335XrnqXOnTvLWDnTNm7cONKCblulucvu2rVrpc2DmYLG7NmzqVKlShqXDgBSOiUJ0lPr16+3ej5v3jy5kealLHjyWBNuG+aeqlpz1\/NcWPXq1aPjx4\/L6HOe\/4of8\/QlHKUBALSk2Bk\/bK1PZGvCV1vu3r0rP3n8m6VFixbRwoULJYjwYntDhw6VoJLcdJvC4raPQ4cOSfAoXrw4bdy4USJxVFSUDC4EAHCG9UDG2FifiPe9zsuXL6lPnz5UpUoVKlasmHl\/q1atJHjwTOTc2WjBggXUpk0b0oJuJ1N0NEymCCaYTBEcMZniiSsP7TovML2bqhoIT9v022+\/0c6dOyl79uzxnrd161aqVasWnTlzRsbLpegUlsFgeG0jOR+3NdEiAIDeUlhedqarLPXq1YvWrFlDkZGRCQYPxktcMAQQIvrll1\/iPcbpK16pkKt2AABaUpLgNTkhxB2H+DrIY+DsmSyWU\/0sICCAkpvuAkjjxo3j7ON+0J9++imtXr2aWrduTSNHYtU0ANCWkgTDCbgL7+LFi2nVqlUyFsS0dAW3m3h7e8sYOD5ev359ypAhAx05ckQW1eMeWiVKlKDkpttGdHb58mXp78yN6Jyy4kg7f\/58ypUrl9ZFA4AUTrGzET0xZs6cKT2veLAg1yhMm2n2DU9PT9q8ebOMDSlUqBD1799fFtXjm2st6K4GwvgL5G68U6dOlRUJt2zZQtWqVdO6WAAASZ7CSkiOHDl0NYxBdwGER1R+\/fXX0r95yZIlNlNaAACaU7QugPZ0142Xe2Fxro8nTXRzc4v3vIiIiES9Lrrxggm68YIjuvGev\/nYrvMCM\/43Gayr0V0NpF27dpjrCgB0T9G6ADqguwDCc78AAOieonUBtKe7AAIA4AwURBAEEAAANQyIHwggAABqKAggCCAAAOoolNIhgAAAqKAgfiCAAACoYUAAQQABAFBDQQoLAQQAQBVF6wJoDwEEAEAFResC6AACCACACga0oiOAAACoomhdAO0hgAAAqKBoXQAdQAABAFBBQQRBAAEAUMOACKLvNdEBAEC\/UAMBAFBBQQUEAQQAQA0FzegIIAAAahgQPxBAAABUUbQugPbQiA4AoDKFpdjxPzWmT59OuXPnplSpUlHFihVp7969pEcIIAAAKhvRFTu2xFq6dCn169ePhg0bRgcOHKCSJUtS3bp16fr166Q3CCAAADoKIBMnTqTOnTtThw4dqEiRIjRr1izy8fGhH374gfQGAQQAQCcprKdPn9Kff\/5JtWvXNu8zGAzyPCoqivQGjegAACoodsaGJ0+eyGbJy8tLtthu3rxJL168oCxZsljt5+cnTpwgvUkxASS1V8qubPEf8JgxY2jIkCE2\/3BTkm6VclNKhr8Fx0hl59Vz+KgxNGLECKt93L4xfPhwcnaK0Wg0al0ISHr37t2jtGnT0t27dylNmjRaFwc0hL+F5PUkETUQTmFxe8fy5cspJCTEvD80NJTu3LlDq1atIj1J2bflAABJzMvLSwK15RZfzc\/T05PKli1LW7ZsMe97+fKlPK9UqRLpTYpJYQEAOIN+\/fpJjaNcuXJUoUIFmjRpEsXExEivLL1BAAEA0JEPPviAbty4QV9++SVdvXqVSpUqRevXr4\/TsK4HCCApBFeZueEOjaaAvwX969Wrl2x6h0Z0AABQBY3oAACgCgIIAACoggCSQm3fvp0URZG+5QnhGUG5F4gJN+rVqVOHfH19yd\/fPxlKCnqFvw1AANG59u3by4WeN+4jni9fPho5ciQ9f\/78jV63cuXKdOXKFRlQxubNm2fzP\/p9+\/ZRly5dzM\/Dw8Pl9w4dOkSnTp16ozLA6\/\/dx44da7V\/5cqVsj854W8D4oMA4gTee+89+Q\/z9OnT1L9\/f5kCYfz48W\/0mhyMsmbN+tqLUaZMmWRkrMnZs2dloFP+\/Pkpc+bMb1QGSBivBfH1119TdHQ06RH+NgABxAlwd0u+2OfKlYu6d+8uM3P++uuvcmFp164dpUuXTv5DrlevngQZkwsXLlBwcLAc57RC0aJFad26dXFSWPyYBynx1Bam2o5pnh7LNAU\/XrFiBf34449yDt8lQ9Lhf2f+d+d5q+Kzc+dOqlatGnl7e1OOHDmod+\/eMujMhG88GjRoIMcDAwNp8eLFcVJPPH148eLF5W+EX6NHjx704MEDOYa\/DUgIAogT4osBz5nD\/5Hu379fgglP9cw9suvXr0\/Pnj2T83r27Clz8ERGRtLRo0flbtbPz89mOosvBDzFAl9weBswYIDNlAXXhlq0aCHnTJ48OVk+b0rl5uZGYWFhNHXqVPrf\/\/4X5zjf8fO\/R9OmTenIkSOyEBEHFMvxA3yDcfnyZQkEfIH\/7rvv4ixMxNOFT5kyhY4dO0bz58+nrVu30qBBg+QY\/jYgIRhI6EQ4QPCcOBs2bJDaBufD\/\/jjD\/mPnC1atEjuIHl\/8+bN6eLFi3Jx4btLlidPnnjTWdwWwneOfMebUMqCa0McwBI6Dxzn\/fffl5HIPPBvzpw5Vse4ZtK6dWvq06ePPOfUEQeCoKAgmjlzJv3zzz+0efNmubjztBhs9uzZcp4l0++bahKjRo2ibt260YwZM\/C3AQlCAHECa9askZoD1yx4YrVWrVpRkyZNZD+vl2ySIUMGKliwIP3999\/ynNMZnPLauHGjpEM4mJQoUULDTwJqcM3xnXfeiXPnf\/jwYal58I2D5U0G\/42cP39eGrLd3d2pTJky5uPcCYNTmpY4yHAw4vUmeKZe7qDx+PFjevjwoVUbB0BsSGE5gZo1a0rPFm7fePTokaQZ7OmJ06lTJzp37hy1bdtWUlh8F8rpEHAu1atXlzWxef0OS9xO0bVrV\/nbMG0cVPjvJG\/evHa9NtdSGjZsKDcWnOLi1fCmT58uxzhNCpAQ1ECcADdu8p2jpcKFC8ud4p49e8wprFu3btHJkydlHWUTTmlxOoI3vgB9\/\/339PHHH8d5D05V8EpooE\/cnZdTWVzDNOGaxfHjx+P8bZjwufw3cvDgQekdxc6cOWPVq4sDBtdYJkyYIG0hbNmyZVavg78NiA9qIE6K89iNGzemzp07S8Mp33m2adOG3nrrLdlvym1zewmnMw4cOEDbtm2TwGML5775jpbbWHhZTU5fgH5wOxa3d3Abh8ngwYNp165d0mhuqqHygkOmRvRChQpJ6pLHauzdu1cCCT\/mdgpTDZaDD6dGuWbKtdUFCxbQrFmzrN4bfxsQHwQQJzZ37ly5s+QUBC82w\/lv7qbr4eEhx\/mukXticdDgHjIFChSQhlFbuBbDtRSeSpobRMeNG5fMnwZehweQcm3BhNNOO3bskLYO7spbunRpmQI8W7Zs5nO4Wy1PA85pMG6Q5xuO1KlTyxgTVrJkSenGy+0sxYoVk\/aU2N2G8bcB8cFsvAApCHcH5rQmN5zXqlVL6+KAk0MAAXBhPKaD00+cAuPxGTy+49KlS1JrMdVUAdRCIzqAC+P2jc8++0zaNzh1xekoTlMheIAjoAYCAACqoBEdAABUQQABAABVEEAAAEAVBBAAAFAFAQQAAFRBAAGXxeulhISEmJ\/XqFHDaupyva0\/D+BsEEDAZdZ5f52IiAj66quv7DoXF32A18NAQtAEz83Fc3nxiok8fxfP2cWD22JPWc5TinOQcYT06dM75HUA4BXUQEBX67yb0k6jR4+WSQFN05f\/+++\/slyqv7+\/BAKecZjXsjDhiSP79esnx3lhLZ6yI\/YY2dgpLA5ePKMtzw3F5eGaEK\/6x6\/La7AwXnzJco1vnsyQJxvk9cV5VluejHD58uVW78MBkSeu5OP8OpblBHAlCCCgq3XeGU8bzuuabNq0SVZd5Ok4eEElnorj999\/l2V8eYVGrsWYfofXs5g3bx798MMPMr397du36ZdffknwPXm98CVLlsgU6byK47fffiuvywGFF1diXA7LNb45ePAMtzzlOa8h3rdvX5lGn2fFNQU6Xi0yODhYpljnRb0+\/fTTJP72ADTCU5kAJKfQ0FBj48aN5fHLly+NmzZtMnp5eRkHDBggx7JkyWJ88uSJ+fwFCxYYCxYsKOea8HFvb2\/jhg0b5HlAQIBx3Lhx5uPPnj0zZs+e3fw+LCgoyPjJJ5\/I45MnT3L1RN7blm3btsnx6Oho877Hjx8bfXx8jLt27bI6t2PHjsaWLVvK4yFDhhiLFClidXzw4MFxXgvAFaANBHSzzvvw4cOlLYRnjrVs9+DFsnglPa6BWOJ1u8+ePUt3796VWoLl+vC8Fjgv4RvfVG9cO3Bzc6OgoCC7y8xl4MWU6tSpY7Wfa0G8FgfjmoxlORiv1QLgihBAQBPcNjBz5kwJFNzWwRd8yyV8LfF05LxwFs8iGxsvcKQ2ZZZYXA62du1aWfnRErehAKQ0CCCgm3Xe48Nrfy9dupQyZ85MadKksXlOQECArA\/PK+8x7hLM633z79rCtRyu+XDbBTfgx2aqAVmuBc5rzXOguHjxYrw1F179kTsDWNq9e7ddnxPA2aARHXSP1wLPmDGj9LziRnRe453HafTu3VtW2GOffPIJjR07llauXEknTpygHj16JDiGg9f5Dg0NpY8++kh+x\/Say5Ytk+PcO4x7X3Gq7caNG1L74BTagAEDpOF8\/vz5kj7jteZ5PXF+znjpV16bfODAgdIAv3jxYmncB3BFCCCgez4+PhQZGUk5c+aUHk58l9+xY0dpAzHVSPr3709t27aVoMBtDnyx5zXAE8IptGbNmkmwKVSokKwXHhMTI8c4RTVixAjpQcVrivfq1Uv280DEoUOHSm8s01rznNLibr2My8g9uDgocRdf7q0VFhaW5N8RgBawoBQAAKiCGggAAKiCAAIAAKoggAAAgCoIIAAAoAoCCAAAqIIAAgAAqiCAAACAKgggAACgCgIIAACoggACAACqIIAAAIAqCCAAAKAKAggAAKiCAAIAAKoggAAAgCoIIAAAoAoCCAAAkBr\/B8MqWo5NcvqCAAAAAElFTkSuQmCC",
+    "hasil_prediksi": [
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "baru pertama kali belanja di sini dan saya puas dengan pelayanan nya sayuran nya segar hargapun tidak mahal berikut bapa grab nya pun ramah sangat sukaa pokonya mak"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "pesan jam pagi sampai jam di tangerang kota packing oke sangat sayuran segar semua besar dan bagus recommended items seller semoga varian sayuran lainnya"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "langganan beli buah dan sayur disini produknya baik pengirimannya cepat dan aman"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "pesanan jelek sayurannya busuk"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sayuran yang layu dan busuk"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "barang uda sampe sesuai pesanan belom dipake semoga ok ya"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "produknya baik dan bagus semua langganan belanja di toko ini packingnya juga aman dan rapi"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "hal pertama yang membuat saya senang blanja di toko ini adalah responsnya cepat dan sekarang paketnya sudah diterima dengan baik bahkan ditambahin bubble wrap terima kasih seller"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "yang aku beli di sini seger semua sayuran pun tidak ada yang busuk beberapa kali beli di sini selalu puas benar"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sudah langganan belanja disini pengiriman cepat sayuran dan buah nya baik terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bawangnya besar dan kualitasnya bagus"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sesuai pesanan proses cepat hari sampai"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "selalu segar sayuran nya kalau belanja disini masya allah bapak gojek nya ramah sangat kasih doa juga katanya sehat semua ya teteh hikz kasih bintang"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sayurnya ada yang busuk"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "bawangnya bagus dan segar"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "respond cepat pengiriman cepat packing rapih dan aman kualitas bawang bagus recommended seller"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "maaf baru clik selesai untuk semua bahan sayuran pokoknya tidak diragukan lagi semua baik tanpa ada yang ca terima kasih seller"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "senang sangat belanja di sini buah dan sayur nya bagus dan fress barang nya juga di peking dengan bagus dan rapi tidak takut pecah atau rusak cepat proses nya terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "pengiriman cepat packing rapi kualitas produk bagus"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "luar biasa pengiriman cepat sampai tujuan dan kualitas barang sangat bagus dan baik harga sayuran juga sangat murah respon penjual juga baik sukses selalu buat penjua"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kualitas sayurannya segar semua recommended seller bawangnya besar segar semua"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "respon penjual cepat perniriman cepat sayur dan buah semua baik recommended seller terimakasihh seller"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "produknya bagus original sesuai pesanan packing rapih pengirimannya cepat mantaap terima kasih banyak tokopedia seller sukses selalu yaa amin"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "packing rapih aman dan rapih barang baik recommended seller sangat terima kasih"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "bawangnya bagus semua dan gede sesuai pesenan"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "recommend seller packingnya aman dibungkus per produk kualitas juga fresh top"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bahan buah dan sayur semuanya baguspuas sangat belanja disini"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kualitas produk bagus packing rapi sudah kesekian kali belanja di toko ini recomended"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "barang bagus packing rapi pengiriman cepat"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya ada yang busuk dan layu"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sayurnya ada yang busuk dan layu"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bawang betul size besar tapi kurang quality nya kering dan sebentar banyak yang jadi busuk"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sesuai pesanan gede n tidak lembab jadi bisa tahan lama disimpan"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "orderan sesuai sayurannya seger pelayanan ramah ada barang yang kosongtdk layak jual uangnya di refund terima kasih banyak kak"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bagus sangat sayurannya semua bersih baru pertama kali order jam dan cpt sangat sudah sampai terima kasih ya"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kesekian kali belanja disini selalu dapat yang bagus packing juga aman dan rapih terima kasih seller tokopedia dan abang kurir"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "packingan rapih aman dikemas per produknya juga baik terimakasih seller"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sudah diterima dengan aman ramah fast responproduknya juga baik"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "packingan bagus dibungkus plastik lalu dikardusin rapi dan bersih barang aman sampai rumah bakal repeat order lg pastinya"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "buah sayur selalu baik dan dikemas setiap produknya top pelayanannya"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "jarang ke pasar smnjak nemu toko ini buah sayurnya seger bawangnya juga gede pertahankan ya"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "suka sangat belanja di toko ini produknya baik semua packingnya rapi dan aman pengirimannya juga cepat terima kasih ya"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "selalu puas belanja di sini terima kasih seller"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "bawangnya bagus tidak ada yang busuk dan tidak dicampur sama yang kecil pokoknya kwalitasnya bagus bngtt benar"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "produk selalu fress packingnya per produk respon bagus"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "cepet sampai produk sesuai gambar dan keterangan toko memuaskan untuk toko ini"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sayurannya ada yang busuk dan layu"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "produknya segar dan fresh pengirimannya rapi aman dan cepat"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bagus dan segar pelayanan mantap packing aman sudah langganan disini"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bagus bawangnya besar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "paket sayurannya sudah sampe bosqu tidak bs coment apalg pokoknya semua sayuran produk yang dibeli ditoko ini smuanya baik tidak adacyg layubesteiu"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Positif",
+            "standardized_text": "bawang nya gede sangat masih bagus baik semua nya"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "pengiriman sesuai dan cepat terimakasih seller"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "selalu puas belanja disini pengiriman cepat barang selalu baik"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Positif",
+            "standardized_text": "bagus bawangnya gede n kering"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kualitas produk bagus packing rapi"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "mantab ordernya jam lalu sekarang sudah saya terima dengan baik dan aman dan sudah diterima sesuai pesanan terimakasih"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "kualitanya kurang dan ada yang busuk"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "ada yang busuk dan layu"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sudah nyampe yasayur segarpacking aman sangat terimakasih sellertoped dan kurir"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "terima kasih boskuh toko langgananku always cepat produknya baik"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "dah sering beli disini bawang nya sesuai"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sudah langganan biasa beli disini terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "barang telah sampai dengan kondisi bagus"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "tidak puas belanja disini sangat mengecewakan ada yang busuk sayurnya"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "busuk dan sudah tidak segar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bawang merahnya gede sesuai gambar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "baguus besar dan bersih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "barang telah sampe dengan kondisi bagus"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya sudah tidak segar dan layu"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sayurnya sudah tidak segar dan layu"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "oke benar segar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "segar dan besar terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "mantaapp benar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bawang besar dan bagus tks"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "kualitas ok benar"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "layu dan busuk"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "mantap bawangnya d pikih yang bagus benar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bawangnya banyak yang busuk"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "besar dan segar terima kasih "
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sayur sudah ada yang busuk dan layu"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "paket sudah saya terima dengan baik terimakasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "tidak segar dan layu"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "langganan sayuran bagus "
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "barang sudah diterima tapi ada yang layu dan juga busuk"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sudah layu"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "ada yang busuk dan tidak segar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "ada yang busuk dan tidak segar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayur kuning dan jelek"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "barang baik seller responsif pengiriman juga cepat makasii"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "respon cepat packing rapi barangnya bagus sesuai deskripsi"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "selalu belanja di toko ini baik semua packingnya juga rapi kirimnya cpt"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "fast respon penjual ramah barang berkualitas semuanya bagus"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "paket sudah diterima dengan baik dan sudah langganan saya cocok blanja di sini untuk jarak sebenarnya agak jauh dr tmp tinggal sy tp sy nyaman sy suka responnya yang"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "daun bawangnya masih baik padahal sudah disimpan beberapa hari sewaktu datang baik sangat bagus bersih tidak ada tanahnya terima kasih seller sukses selalu"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "terharu aku tuu kaya belanja di supermarket sayurnya bersih mulus seger lagi di pertahankan ya pasti bakal repeat order"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sudah beberapa kali order disini sayurnya segar packing rapi recommended"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "senang sangat belanja disini dilist item yang kita pesan per ditempel dibox  buka box nya tersusun rapi sayuran smua baik lebih baik dr belanja di mall terima kasih s"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurannya super seger rekomend sangat belanja disinii"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "daun bawang segar  dan wangi sangat bagus terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "barang tidak ada uang di kembalikan cash tanpa pemberitahuan"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "daun bawang nya bagus dan bersih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "puas sangat belanja disini sayuran nya baik semua"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sudah busuk"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sudah tidak segar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "daun bawangnya seger terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "terima kasih daun bawang aman sampai di tmpt packing"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "terima kasih ya paketnya diterima dengan baik paket diterima sesuai pesanan"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "seperti biasa selalu memuaskan belanja disini terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "baik n ok sangat "
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "dikirim yang besar"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "ok buanget disini baik"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "seger sangat daun bawang nya benar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "ada yang busuk"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "segar sangat"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sayur busuk dan kuning"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sayurnya ada yang busuk"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "cakep sayurnya kayak yang beli wkwk tapi emang bagus dan syeger sayurnya terima kasih ya gan suka sudah pesen yang ke x neh tidak kecewain jadi puas belan"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "puas belanja disini via tokopedia cepat fast respond dan masih segar sayurannya tidak perlu bolak balik pasar menghemat waktu dan biaya transport next pesan lagi"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sudah langganansemua produk freshhrga terjangkaufast responthanks seller"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "pengiriman cepat packing rapi produk sesuai terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "barangnya cepat sampai kondisi bagus dan segar kemasannya rapih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "semuanya baik packing cepat dan rapi pengiriman cepat"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kualitas sayurannya segar semua recommended seller ngalahin kualitas supermarkey"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kualitas produk bagus baik terima kasih seller dan driver pengirim buat pelayanannya"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "produknya selalu segar dikemas masing produk bersih respon penjual nya cepat top"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "kualitas produk bagus baik sudah beberapa kali beli di toko ini puas terima kasih seller dan driver pengirim atas pelayanannya"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "buncisnya bagus pengirimannya juga cepat puas"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "ini toko langganan saya kualitas top respon top ramah top packingan aman mantap terjamin"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "pesanan mendarat aman packingnya selalu rapi dan aman pelayanan oke sangat sudah jadi langgananku"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "pengiriman cepat  sayur bersih baik super puas"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "proses cepat packing aman msh segar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "pengiriman cepat dan sesuai terimakasih"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "dapet yang layu dan tidak segar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya sudah tidak segar dan sudah ada yang busuk"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sudah layu dan tidak segar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sip lengkap segar "
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya tidak segar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "ini toko langganan saya the best"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sesuai pesanan"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bintangnya top"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya sudah layu dan ada yang busuk"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sudah ada yang busuk dan layu"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "selalu puas terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "buncisnya baik "
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "salut sellernya bungkus satu persatu mirip sama saya yang tipenya tekun kasih ulasan pengirimannya cepat terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya bagus semua dan terlihat sangat segar seperti baru dipetik tidak ada yang rusak atau busuk packaging juga rapih dan sangat aman"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Positif",
+            "standardized_text": "masih seger dan packingnya rapii recommended"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "segerfreshrecommended belanja disinibelanja cuma itempacking pake kardus"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kangkung nya baik cuma kok tumben ini ada bintik putih biasanya cakep semua kangkung nya next order semoga tidak gini ya kak kangkung nya terimakasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "fast respon pelayanan baik sayur baik semua sudah langgananthanks seller"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya segar pengirimannya cepat packagingnya bagus pengalaman pertama belanja di sini dan sangat memuaskan"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "barangnya bagus baik packing aman n rapi"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sayuran bagus semuasegarpacking rapibakal langganan"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "seperti biasa memuaskan dibungkus satu dg plastik rapi sangat"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "produk baik packing yes pengiriman the best"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sudah langganan disinirecommendedsayuran baik semuapengiriman cepat"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "lbh suka belanja daring karena barangnya baguss terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "seller responsive barang diterima dalam kondisi baik sayur relative bagus dan segar kangkungnya jenis yang besar segar dan bagus harga juga ok rekomen"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bagus sangat bahannya dijamin pasti langganan terima kasih seller"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kangkung nya gede sangat batang nya pas dtg kirain bakal tidak enak ternyata enak crunchy sangat"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "proses ok produk memuaskan packing bagus dan aman pengiriman juga ok bakalan repeat order pastinya keep up the good work ya"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "buahnya bagus manis dan respon seller cepat"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "di proses cepat sayuran bagus sangat"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bagus sangat semua sayuran segar bersih besar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "packing aman dari hujan dilapisi plastik di luar box langganan pakai same day gosend order jam dikirim jam sampai jam"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "baik dan tidak ada sama sekai bercak putih gt bersihlah intinya aku agak picky utk tahu dan sayuran tp di toko ini best packingan kardus dan semuanya rapi bersih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya segar dan packingnya bersih tidak kecewa beli disini semoga bsk beli lg sesegar ini ya kak"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kangkungnya segar jenis kangkung yang besar daunnya"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kangkungnya juga sudah kuning pas dtg jadi dikembalikan uangthanks"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "bagus cepat enak benar"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "cakep sangat sayurnya benar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya bagus ky beli d pasar kl lg tidak sempet k pasar ini life savior sangat"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "selalu happy belanja di toko ini terima kasih untuk service nya yang luar biasa sukses selalu ya"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "packing aman msh seger"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "ada yang sudah kuning daunnya cukup banyak pula sayang"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "mantap kangkungnya benar"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "semuanya seger sangat"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "selalu baik selalu bintang kalau belanja disini"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya segar "
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "seger sangat dan banyak he terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "setiap beli kangkung di sini selalu segar benar"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sayurnya baik puas belanja di toko ini"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "shop quality benar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "tumben tidak ada yang kering benar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kangkungnya besar dan segar benar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kualitas kangkung nya bagus"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "langganan yang seger disini"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "masih fresh dan segar benar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "always baik benar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "masih segar sangat benar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "mantap segar recommended"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya sudah banyak yang layu"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya ada yang tidak segar dan bonyok"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sayurnya tidak segar dan layu"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "selalu segar terima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "proses pengantaran cepat dan semua nya baik memuaskan bahan yang tidak ada lgsg direfund uangterima kasih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "pertama kali belanja disini hasilnya puas dengan barang dan pelayanannya proses pengiriman cepat pakai gosend instan packing aman pakai kardus dan yang paling penting s"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "pengiriman cepat packing rapi produk ok terima kasih"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Positif",
+            "standardized_text": "yang aku beli di sini seger semua sayuran pun tidak ada yang busuk beberapa kali beli di sini selalu puas benar"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "sudah berkaliorder disni tetap jadi langanan favorit ku semua bahan sayurannya freshpokok e rekommed sangat dehyukk yang males prg kpasar belanja dis"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "produk segar sesuai ekspektasi admin ramah dan akomodatif karena saat pengiriman hujan kardusnya dilapisi plastik saya hargai  effortsnya sukses terus thank yang"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "proses cepat packing rapih kualitas produk juga oke"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "selalu langganan kalau mau beli sayur buah disini barang semua bagus dan baik pengemasan rapih dan aman respon nya cepat tolong dibanyakin lagi menu lauk nya d"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "sayurannya bagus segar uda bbrpa kali order disini puas cuma kemarin sempet beli alpukat kurang bagus yang lainnya oke"
+        },
+        {
+            "actual": "Negatif",
+            "predicted": "Negatif",
+            "standardized_text": "maaf baru bs ksh ulasan td sy langsung pergi tapi produk baik bagus dan cepat terima kasih seller ya sukses selalu"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "suka sangat sama daun bawangnya gede trus bersih"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "terimakasih pesanannya sudah diterima dengan baikaman packing rapih kualitas kesegaran oke"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "fast responbrng freshrecomen belanja ini"
+        },
+        {
+            "actual": "Positif",
+            "predicted": "Positif",
+            "standardized_text": "kualitas ok packing aman benar"
+        }
+    ]
+}

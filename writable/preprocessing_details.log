@@ -1,0 +1,8 @@
+Starting preprocessing...
+
+Processing global TF-IDF:
+Number of documents: 1048
+Global TF-IDF successful. Matrix shape: (1048, 885)
+
+Generating classification data:
+Classification data saved successfully

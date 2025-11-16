@@ -1,0 +1,325 @@
+/* Loading Animation Styles */
+.loading-spinner {
+    width: 80px;
+    height: 80px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #0d6efd;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading-dots {
+    display: inline-block;
+}
+
+.loading-dots::after {
+    content: '';
+    animation: dots 1.5s steps(5, end) infinite;
+}
+
+@keyframes dots {
+    0%, 20% { content: ''; }
+    40% { content: '.'; }
+    60% { content: '..'; }
+    80%, 100% { content: '...'; }
+}
+
+.progress-bar-animated {
+    animation: progress-bar-stripes 1s linear infinite;
+}
+
+@keyframes progress-bar-stripes {
+    0% { background-position-x: 1rem; }
+}
+
+.loading-steps {
+    margin-top: 20px;
+}
+
+.loading-step {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    opacity: 0.5;
+    transition: opacity 0.3s;
+}
+
+.loading-step.active {
+    opacity: 1;
+}
+
+.loading-step i {
+    margin-right: 10px;
+    color: #0d6efd;
+}
+
+.btn-processing {
+    position: relative;
+    pointer-events: none;
+}
+
+.btn-processing .btn-text {
+    opacity: 0;
+}
+
+.btn-processing .spinner-border {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Modal Loading Styles */
+.loading-modal .modal-content {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.loading-modal .modal-body {
+    padding: 3rem;
+    text-align: center;
+}
+
+/* Modal Backdrop */
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1040;
+}
+
+.modal-backdrop.fade {
+    opacity: 0;
+    transition: opacity 0.15s linear;
+}
+
+.modal-backdrop.show {
+    opacity: 1;
+}
+
+/* Modal Display */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1050;
+}
+
+.modal.show {
+    display: block;
+}
+
+.modal-open {
+    overflow: hidden;
+}
+
+/* Stat Card Animations */
+.stat-card {
+    transition: transform 0.3s cubic-bezier(.4,2,.6,1), box-shadow 0.3s;
+    opacity: 0;
+    transform: translateY(40px) scale(0.97);
+    animation: fadeInUp 0.7s forwards;
+}
+
+.stat-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 0.5rem 1.5rem rgba(0,0,0,.15);
+    z-index: 2;
+}
+
+.stat-card:nth-child(1) { animation-delay: 0.1s; }
+.stat-card:nth-child(2) { animation-delay: 0.2s; }
+.stat-card:nth-child(3) { animation-delay: 0.3s; }
+.stat-card:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Results Section Animations */
+.results-section, .results-header, .results-content, .table, .pagination, .btn, .modal-content {
+    animation: fadeInUp 0.7s;
+}
+
+.results-header h4, .results-header h2 {
+    letter-spacing: 1px;
+}
+
+/* Table Styles */
+.table-striped>tbody>tr:nth-of-type(odd)>* {
+    background-color: #f8f9fa;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
+
+.pagination .page-link {
+    border-radius: 50px !important;
+    transition: background 0.2s, color 0.2s;
+}
+
+.pagination .active .page-link {
+    background: #0d6efd;
+    color: #fff;
+    border: none;
+}
+
+.btn-anim {
+    opacity: 0;
+    transform: translateY(30px) scale(0.97);
+    animation: fadeInUp 0.7s 0.5s forwards;
+}
+
+/* Pulse Animation for Loading */
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Fade In Animation */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Bounce Animation */
+.bounce {
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Shimmer Effect */
+.shimmer {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+/* Loading Text Animation */
+.loading-text {
+    overflow: hidden;
+    border-right: 2px solid #0d6efd;
+    white-space: nowrap;
+    animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: #0d6efd; }
+}
+
+/* Progress Circle */
+.progress-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: conic-gradient(#0d6efd 0deg, #e9ecef 0deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: progress-circle 2s linear infinite;
+}
+
+@keyframes progress-circle {
+    from {
+        background: conic-gradient(#0d6efd 0deg, #e9ecef 0deg);
+    }
+    to {
+        background: conic-gradient(#0d6efd 360deg, #e9ecef 360deg);
+    }
+}
+
+/* Loading Wave */
+.loading-wave {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.loading-wave div {
+    width: 8px;
+    height: 20px;
+    background: #0d6efd;
+    border-radius: 4px;
+    animation: wave 1.2s ease-in-out infinite;
+}
+
+.loading-wave div:nth-child(1) { animation-delay: 0s; }
+.loading-wave div:nth-child(2) { animation-delay: 0.1s; }
+.loading-wave div:nth-child(3) { animation-delay: 0.2s; }
+.loading-wave div:nth-child(4) { animation-delay: 0.3s; }
+.loading-wave div:nth-child(5) { animation-delay: 0.4s; }
+
+@keyframes wave {
+    0%, 40%, 100% {
+        transform: scaleY(0.4);
+    }
+    20% {
+        transform: scaleY(1);
+    }
+} 

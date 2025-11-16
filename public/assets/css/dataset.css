@@ -1,0 +1,403 @@
+/* Dataset Page Styles */
+.dataset-header {
+    background: var(--gradient-primary);
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+    border-radius: var(--radius-lg);
+    color: var(--white);
+}
+
+.dataset-header h2 {
+    margin-bottom: 1rem;
+}
+
+.dataset-actions {
+    margin-bottom: 2rem;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.dataset-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+}
+
+.dataset-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.table-responsive {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.table {
+    margin-bottom: 0;
+    width: 100%;
+}
+
+.table thead th {
+    background: var(--light);
+    border-bottom: 2px solid var(--primary-light);
+    color: var(--dark);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    padding: 1rem;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(67, 97, 238, 0.05);
+}
+
+.table td {
+    vertical-align: middle;
+    padding: 1rem;
+}
+
+/* Upload Form Styles */
+.upload-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.upload-header h2 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.upload-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.upload-area {
+    border: 2px dashed var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    background: var(--light-bg);
+}
+
+.upload-area.drag-over {
+    border-color: var(--primary-color);
+    background: var(--primary-color-light);
+}
+
+.upload-area.has-file {
+    border-style: solid;
+    border-color: var(--success-color);
+}
+
+.upload-content {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.upload-content i {
+    color: var(--primary-color);
+    transition: transform 0.3s ease;
+}
+
+.upload-area:hover i {
+    transform: translateY(-5px);
+}
+
+.upload-input {
+    margin: 1.5rem 0;
+}
+
+.upload-input input[type="file"] {
+    padding: 0.75rem;
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+}
+
+.upload-requirements {
+    text-align: left;
+    background: var(--light-bg);
+    padding: 1rem;
+    border-radius: var(--border-radius);
+}
+
+.upload-requirements h5 {
+    color: var(--text-color);
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.upload-requirements ul li {
+    margin-bottom: 0.5rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.selected-file {
+    text-align: left;
+    padding: 1rem;
+    background: var(--success-color-light);
+    border-radius: var(--border-radius);
+}
+
+.selected-file h5 {
+    color: var(--text-color);
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.file-info {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.upload-actions {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.upload-help {
+    background: var(--light-bg);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+}
+
+.help-header {
+    margin-bottom: 1rem;
+}
+
+.help-header h5 {
+    color: var(--text-color);
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.help-content ol {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    padding-left: 1.2rem;
+}
+
+.help-content ol li {
+    margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .upload-card {
+        padding: 1rem;
+    }
+    
+    .upload-area {
+        padding: 1rem;
+    }
+    
+    .upload-actions {
+        flex-direction: column;
+    }
+    
+    .upload-actions .btn {
+        width: 100%;
+    }
+}
+
+/* Stats Cards */
+.stats-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    flex: 1;
+    min-width: 200px;
+    background: var(--white);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: var(--shadow-md);
+    transition: all 0.3s ease;
+}
+
+.stat-box:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.stat-box i {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.stat-box h4 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--dark);
+}
+
+.stat-box p {
+    color: var(--gray);
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Dataset Header Styles */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+    margin: 0 -15px;
+    padding: 0 15px;
+    width: calc(100% + 30px);
+    position: relative;
+    left: 0;
+    right: 0;
+}
+
+.page-header {
+    position: relative;
+    margin-top: -1.5rem;
+    margin-bottom: 2rem;
+}
+
+.header-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.1;
+}
+
+/* Stats Card Styles */
+.stat-card {
+    transition: transform 0.3s ease;
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card .stat-icon {
+    margin-bottom: 1rem;
+}
+
+.stat-card .stat-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+}
+
+.stat-card .stat-label {
+    font-size: 0.875rem;
+    color: #6c757d;
+}
+
+/* Header Actions Styles */
+.header-actions .btn {
+    border: none;
+    backdrop-filter: blur(10px);
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+}
+
+.header-actions .btn-light {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.header-actions .btn-light:hover {
+    background: #ffffff;
+}
+
+.header-actions .btn-danger {
+    background: rgba(220, 53, 69, 0.9);
+}
+
+.header-actions .btn-danger:hover {
+    background: #dc3545;
+}
+
+/* Table Styles */
+.dataset-table {
+    background: #fff;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.table-header {
+    padding: 1.5rem;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.table-actions .input-group {
+    width: 250px;
+}
+
+/* Empty State Styles */
+.empty-state {
+    padding: 4rem 2rem;
+    text-align: center;
+    background: #fff;
+    border-radius: 0.75rem;
+}
+
+.empty-state-icon {
+    font-size: 4rem;
+    color: #6c757d;
+    margin-bottom: 1.5rem;
+}
+
+/* Utility Classes */
+.opacity-90 {
+    opacity: 0.9;
+}
+
+.container-fluid {
+    max-width: 1920px;
+}
+
+/* Main Content Wrapper */
+.main-content {
+    position: relative;
+    overflow-x: hidden;
+    padding-top: 60px; /* Adjust based on your navbar height */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .header-actions {
+        flex-direction: column;
+        gap: 0.5rem !important;
+    }
+    
+    .header-actions .btn {
+        width: 100%;
+    }
+    
+    .table-actions .input-group {
+        width: 100%;
+    }
+    
+    .stat-card {
+        margin-bottom: 1rem;
+    }
+} 

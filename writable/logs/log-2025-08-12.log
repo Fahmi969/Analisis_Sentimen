@@ -1,0 +1,150 @@
+ERROR - 2025-08-12 13:47:28 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\sentiment_app\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\sentiment_app\system\Database\MySQLi\Connection.php(201): mysqli->real_connect()
+#1 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\sentiment_app\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 C:\xampp\htdocs\sentiment_app\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\sentiment_app\system\BaseModel.php(679): CodeIgniter\Model->doFindAll()
+#6 C:\xampp\htdocs\sentiment_app\app\Controllers\Preprocessing.php(22): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(933): App\Controllers\Preprocessing->hasil_preprocessing()
+#8 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\xampp\htdocs\sentiment_app\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\sentiment_app\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\xampp\htdocs\sentiment_app\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\xampp\htdocs\sentiment_app\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\sentiment_app\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\sentiment_app\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 C:\xampp\htdocs\sentiment_app\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\sentiment_app\system\BaseModel.php(679): CodeIgniter\Model->doFindAll()
+#5 C:\xampp\htdocs\sentiment_app\app\Controllers\Preprocessing.php(22): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(933): App\Controllers\Preprocessing->hasil_preprocessing()
+#7 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\xampp\htdocs\sentiment_app\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\sentiment_app\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\xampp\htdocs\sentiment_app\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\xampp\htdocs\sentiment_app\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2025-08-12 13:47:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: preprocessing]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll()
+ 5 APPPATH\Controllers\Preprocessing.php(22): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Preprocessing->hasil_preprocessing()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\sentiment_app\\public\\index.php')
+ERROR - 2025-08-12 13:47:32 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\sentiment_app\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\sentiment_app\system\Database\MySQLi\Connection.php(201): mysqli->real_connect()
+#1 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\sentiment_app\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 C:\xampp\htdocs\sentiment_app\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\sentiment_app\system\BaseModel.php(679): CodeIgniter\Model->doFindAll()
+#6 C:\xampp\htdocs\sentiment_app\app\Controllers\Preprocessing.php(22): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(933): App\Controllers\Preprocessing->hasil_preprocessing()
+#8 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\xampp\htdocs\sentiment_app\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\sentiment_app\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\xampp\htdocs\sentiment_app\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\xampp\htdocs\sentiment_app\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\sentiment_app\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\sentiment_app\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 C:\xampp\htdocs\sentiment_app\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\sentiment_app\system\BaseModel.php(679): CodeIgniter\Model->doFindAll()
+#5 C:\xampp\htdocs\sentiment_app\app\Controllers\Preprocessing.php(22): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(933): App\Controllers\Preprocessing->hasil_preprocessing()
+#7 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\xampp\htdocs\sentiment_app\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\sentiment_app\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\xampp\htdocs\sentiment_app\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\xampp\htdocs\sentiment_app\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2025-08-12 13:47:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: preprocessing]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll()
+ 5 APPPATH\Controllers\Preprocessing.php(22): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Preprocessing->hasil_preprocessing()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\sentiment_app\\public\\index.php')
+ERROR - 2025-08-12 13:47:40 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\sentiment_app\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\sentiment_app\system\Database\MySQLi\Connection.php(201): mysqli->real_connect()
+#1 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\sentiment_app\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 C:\xampp\htdocs\sentiment_app\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\sentiment_app\system\BaseModel.php(679): CodeIgniter\Model->doFindAll()
+#6 C:\xampp\htdocs\sentiment_app\app\Controllers\Preprocessing.php(22): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(933): App\Controllers\Preprocessing->hasil_preprocessing()
+#8 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\xampp\htdocs\sentiment_app\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\sentiment_app\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\xampp\htdocs\sentiment_app\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\xampp\htdocs\sentiment_app\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\sentiment_app\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\xampp\htdocs\sentiment_app\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\sentiment_app\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 C:\xampp\htdocs\sentiment_app\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\sentiment_app\system\BaseModel.php(679): CodeIgniter\Model->doFindAll()
+#5 C:\xampp\htdocs\sentiment_app\app\Controllers\Preprocessing.php(22): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(933): App\Controllers\Preprocessing->hasil_preprocessing()
+#7 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 C:\xampp\htdocs\sentiment_app\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\xampp\htdocs\sentiment_app\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\sentiment_app\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\xampp\htdocs\sentiment_app\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\xampp\htdocs\sentiment_app\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2025-08-12 13:47:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: preprocessing]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll()
+ 5 APPPATH\Controllers\Preprocessing.php(22): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Preprocessing->hasil_preprocessing()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\sentiment_app\\public\\index.php')
